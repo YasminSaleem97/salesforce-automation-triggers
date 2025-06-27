@@ -1,0 +1,21 @@
+<!--
+  @description       : 
+  @author            : Yasmin Saleem
+  @group             : 
+  @last modified on  : 02-13-2023
+  @last modified by  : Yasmin Saleem
+-->
+<template>
+  <lightning-card  variant="Narrow"  title="Query Selector Demo" icon-name="standard:account">
+    <div class="slds-var-m-around_medium">
+    <h1>Hey I am heading</h1>
+    <template for:each={users} for:item="user">
+      <div class="name" key = {user}>{user}</div>
+    </template>
+    <div class="child" lwc:dom="manual"></div>
+    
+    <button onclick={fetchDetailHandler}>Fetch Details</button>
+    </div>
+  </lightning-card>
+  
+</template>

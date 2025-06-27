@@ -1,0 +1,15 @@
+<template>
+  <lightning-card class="slds-is-relative">
+    <lightning-tab label="Boats Near Me">
+     <!-- The template and lightning-spinner goes here -->
+     <template if:true={isLoading}>
+      <lightning-spinner 
+       alternative-text = "Loading" variant = "brand"> 
+      </lightning-spinner>
+    </template>
+     <!-- The lightning-map goes here -->
+     <lightning-map map-markers={mapMarkers}> </lightning-map>
+     <div slot="footer">Top 10 Only!</div>
+    </lightning-tab>
+  </lightning-card>
+</template>
